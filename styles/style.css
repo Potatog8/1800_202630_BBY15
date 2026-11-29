@@ -137,7 +137,7 @@ html.auth-pending body {
   letter-spacing: 0.25rem;
 }
 
-@media (max-width: 850px) {
+@media (max-width: 870px) {
   .logo_header .app-name {
     display: none;
   }
@@ -197,11 +197,10 @@ html.auth-pending body {
 .bottom-nav-icon {
   width: 1.75rem;
   height: 1.75rem;
-  object-fit: contain; /* the icons have different shapes, so fit each inside the same box */
+  object-fit: contain;
 }
 
 @media (max-width: 460px) {
-  /* Hide the labels visually but keep them readable by screen readers */
   .bottom-nav-link span {
     position: absolute;
     width: 1px;
