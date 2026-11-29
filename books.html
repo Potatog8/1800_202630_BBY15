@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Books | Heirloom Recipes</title>
+
+    <!-- Bootstrap CSS -->
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+
+  <body>
+    <div id="site-header"></div>
+
+    <main class="container mt-5 pb-5 mb-5">
+      <!-- Page Heading -->
+      <section class="mb-4">
+        <h1 class="fw-bold">Books</h1>
+
+        <p class="text-secondary">Discover books and family favourites.</p>
+      </section>
+
+      <!-- books Results -->
+
+      <section>
+        <h2 class="mb-4"></h2>
+
+        <!-- Create Book Button -->
+        <div class="mb-4">
+          <a href="create_book.html" class="btn btn-warning">
+            Create New Book
+          </a>
+        </div>
+
+        <!-- Book Cards -->
+        <div class="row g-4" id="recipeResults">
+          <!-- Books will appear here -->
+        </div>
+
+        <!-- Empty State -->
+        <div id="noResults" class="text-center py-5">
+          <h4>No Books yet!</h4>
+          <p class="text-secondary">
+            Start preserving your family's favourite recipes.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-nav"></div>
+
+    <!-- Bootstrap JavaScript -->
+
+    <!-- Recipe Results JavaScript -->
+    <script type="module" src="/src/main.js"></script>
+
+    <!-- Books Javascript-->
+    <script type="module" src="/src/books.js"></script>
+  </body>
+</html>

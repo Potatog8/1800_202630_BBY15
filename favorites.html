@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Heirloom Recipes - Favorites</title>
+
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+
+  <body>
+    <div id="site-header"></div>
+
+    <main class="container mt-5 mb-5 pb-5">
+      <section class="mb-5">
+        <h1 class="fw-bold mb-4">Favorite Recipes</h1>
+        <p>All your favorite family recipes in one place.</p>
+      </section>
+
+      <div class="row g-4" id="favoriteRecipesContainer">
+        <!-- Favorite recipe cards will be added here using JavaScript -->
+      </div>
+
+      <div id="no-favorites" class="text-center py-5 d-none">
+        <h4>No favorites yet!</h4>
+        <p class="text-secondary">
+          Tap the bookmark on a recipe to save it here.
+        </p>
+      </div>
+    </main>
+
+    <div id="site-nav"></div>
+
+    <script type="module" src="./src/main.js"></script>
+    <script type="module" src="./src/main.js"></script>
+    <script type="module" src="./src/favorites.js"></script>
+  </body>
+</html>

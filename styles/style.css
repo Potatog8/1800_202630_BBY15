@@ -1,1 +1,251 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap');
 
+.logo_header{
+    background-color: orange;
+    padding-left: 1rem;
+}
+
+.logo_header .btn {
+  padding: 0.6rem 1.75rem;
+  font-size: 2rem;
+  border-width: 2px;
+}
+
+.save-btn {
+  display: inline-block;
+  width: 200px;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  background: #d9d9d9;
+  color: #000;
+  border: 1px solid #d9d9d9;
+  border-radius: 0;
+  cursor: pointer;
+}
+
+.save-btn:hover,
+.save-btn:focus-visible {
+  background: #000;
+  color: #fff;
+  border-color: #000;
+}
+
+textarea {
+  field-sizing: content;
+  min-height: 6rem;
+}
+
+.welcome-section {
+    background-color: #fff1e3;
+    color: #713a15;
+}
+
+.welcome-section p {
+    color: #8c552e;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+.btn-warning {
+    background-color: #f97316;
+    border-color: #f97316;
+    color: white;
+}
+
+.btn-warning:hover {
+    background-color: #ea580c;
+    border-color: #ea580c;
+    color: white;
+}
+
+
+.book-card {
+  transition: box-shadow 0.15s ease;
+}
+
+.book-card:hover {
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+html.auth-pending body {
+  visibility: hidden;
+}
+
+.recipe-text {
+  white-space: pre-line;
+}
+
+.favorite-btn {
+  position: relative;
+  z-index: 2; /* sits above the card's stretched-link so it can be clicked */
+  flex-shrink: 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+
+.favorite-btn img {
+  display: block;
+  width: 1.75rem;
+  height: 1.75rem;
+  object-fit: contain;
+}
+
+.recipe-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.recipe-image-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #d9d9d9;
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.app-name {
+    color: #5B2E15;
+    font-family: 'DM Serif Display', serif;
+    font-size: 35px;
+    margin-left: 10px;
+    padding: 20px;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+}
+
+/* Larger version for the top of the recipe page and the form preview */
+.recipe-image-lg {
+  max-width: 640px;
+  margin: 0 auto 1.5rem;
+  border-radius: 12px;
+}
+
+.join-code-display {
+  font-family: monospace;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 0.25rem;
+}
+
+@media (max-width: 850px) {
+  .logo_header .app-name {
+    display: none;
+  }
+}
+
+@media (max-width: 530px) {
+  /* Keep the logo and buttons on one row */
+  .logo_header .container-fluid {
+    flex-wrap: nowrap;
+  }
+
+  .logo_header .btn {
+    padding: 1rem 1rem;
+    font-size: 1.3rem;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 390px) {
+  .logo_header .navbar-brand img {
+    width: 85px;
+    height: 85px;
+  }
+
+  .logo_header .btn {
+    padding: 0.65rem 0.85rem;
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 340px) {
+  .logo_header .navbar-brand img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .logo_header .btn {
+    padding: 0.35rem 0.7rem;
+    font-size: 0.95rem;
+  }
+}
+
+.navbar.fixed-bottom {
+  --bs-navbar-color: #fff;
+  --bs-navbar-hover-color: #fff;
+  --bs-navbar-active-color: #ffa500;
+}
+
+.bottom-nav-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  font-size: 0.75rem;
+}
+
+.bottom-nav-icon {
+  width: 1.75rem;
+  height: 1.75rem;
+  object-fit: contain; /* the icons have different shapes, so fit each inside the same box */
+}
+
+@media (max-width: 460px) {
+  /* Hide the labels visually but keep them readable by screen readers */
+  .bottom-nav-link span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
+}
+
+/* Recipe details text */
+#recipe-description,
+#recipe-origin,
+#recipe-ingredients,
+#recipe-instructions {
+    font-size: 20px;
+    line-height: 1.7;
+}
+
+#recipe-details h2 {
+    font-size: 26px;
+    font-weight: 600;
+}
+
+#recipe-title {
+    font-size: 38px;
+}
+
+
+/* Profile page */
+.profile-page .card-body {
+    font-size: 22px;
+    line-height: 1.6;
+}
+
+.profile-page .card-body h2 {
+    font-size: 28px;
+}
+
+.profile-page .card-body p {
+    margin-bottom: 16px;
+}
+
+.profile-page .btn {
+    font-size: 19px;
+    padding: 8px 14px;
+}
