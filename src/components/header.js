@@ -16,7 +16,7 @@ export function renderHeader(targetId = "site-header") {
       <div class="container-fluid">
         <a class="navbar-brand" href="home.html">
           <img
-            src="images/Heirloom Recipes Logo.png"
+            src="images/heirloom_recipes_logo.png"
             alt="Logo"
             width="100"
             height="100"
